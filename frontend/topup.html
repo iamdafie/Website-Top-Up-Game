@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top-up Diamond - Vincenzostore</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Vincenzo<span class="store">Store</span></div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="topup.html" class="active">Top-up</a></li>
+      <li><a href="#">Promo</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+  <button id="darkModeToggle">🌙</button>
+</header>
+
+<section class="topup-section">
+  <h2>Top-up Diamond</h2>
+  <form id="topupForm">
+    <input type="text" id="username" placeholder="Username / ID Game" required>
+
+    <select id="game" required>
+      <option value="">Pilih Game</option>
+      <option value="Mobile Legends">Mobile Legends</option>
+      <option value="Free Fire">Free Fire</option>
+      <option value="eFootball">eFootball</option>
+      <option value="Genshin Impact">Genshin Impact</option>
+    </select>
+
+    <div class="package-grid" id="diamondPackages">
+      <!-- Paket diamond akan ditampilkan sebagai card -->
+    </div>
+
+    <div id="paymentSection" style="display:none;">
+      <h3>Pilih Metode Pembayaran</h3>
+      <div class="payment-grid">
+        <button type="button" data-method="OVO">OVO</button>
+        <button type="button" data-method="GoPay">GoPay</button>
+        <button type="button" data-method="DANA">DANA</button>
+        <button type="button" data-method="Bank">Bank Transfer</button>
+      </div>
+    </div>
+
+    <div id="topupResult"></div>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Vincenzostore. Semua hak dilindungi.</p>
+  <div class="socials">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Twitter</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
